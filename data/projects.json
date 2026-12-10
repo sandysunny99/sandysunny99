@@ -1,0 +1,113 @@
+{
+  "last_verified": "2026-12-10",
+  "evidence_levels": {
+    "E0": "Proposed concept",
+    "E1": "Implemented in code",
+    "E2": "Unit-tested",
+    "E3": "Integration-tested",
+    "E4": "Verified in a representative real environment",
+    "E5": "Independently validated or production-observed"
+  },
+  "domains": [
+    "Endpoint security",
+    "Cloud & container security",
+    "AI & data security",
+    "Agentic AI & research"
+  ],
+  "projects": [
+    {
+      "name": "CloudShield",
+      "repo": "sandysunny99/cloudshield",
+      "featured": true,
+      "category": "Flagship",
+      "summary": "Finds the containers a Docker engine runs, scans their images with Trivy, Syft and Grype, and links every finding to the raw report it came from. A bounded LangGraph investigation proposes an OpenVEX status for each finding.",
+      "stack": ["Python", "Flask", "LangGraph", "Trivy", "Syft", "Grype", "OpenVEX", "OPA"],
+      "domains": ["Cloud & container security", "Agentic AI & research"],
+      "evidence_kinds": ["tests", "audit", "human gate"],
+      "maturity": "Active prototype",
+      "evidence_level": "E3",
+      "evidence": "Backend suite: 149 passed, 8 skipped (fresh clone, 2026-12-09, commit 318ecf8). Validation against real container workloads is still in progress per the README."
+    },
+    {
+      "name": "AppCompatCheck",
+      "display_name": "AppCompatCheck · ATLAS Intelligence",
+      "repo": "sandysunny99/appcompatcheck",
+      "featured": true,
+      "category": "Flagship",
+      "summary": "Local-first Windows endpoint intelligence. A read-only collector stores system, driver, service, process and Event Log data in SQLite; a loopback gateway serves a dashboard and a read-only MCP server lets Claude answer questions about the machine.",
+      "stack": ["Python", "FastAPI", "SQLite", "psutil", "CIM/WMI", "React", "TypeScript", "MCP"],
+      "domains": ["Endpoint security", "Agentic AI & research"],
+      "evidence_kinds": ["tests", "audit"],
+      "maturity": "Alpha",
+      "evidence_level": "E4",
+      "evidence": "CI green on Linux and a Windows runner; collector, dashboard and performance checks run on the owner's Windows 11 laptop (2026-12-10). Claude Desktop installed-app and .mcpb install not yet verified."
+    },
+    {
+      "name": "Aegis Node",
+      "repo": "sandysunny99/aegis-node",
+      "featured": true,
+      "category": "Flagship",
+      "summary": "Dataset security scanner. Checks CSV, JSON, JSONL, Parquet, XLSX and TXT files for malware, embedded payloads and injection content, produces a sanitized copy and re-scans it. Deterministic scanners decide the verdict; threat intelligence and the LLM only add evidence and explanation.",
+      "stack": ["Python", "FastAPI", "YARA", "ClamAV", "pandas", "PyArrow", "React", "Three.js"],
+      "domains": ["AI & data security"],
+      "evidence_kinds": ["tests", "audit"],
+      "maturity": "Active prototype",
+      "evidence_level": "E3",
+      "evidence": "694 passed, 12 skipped, 1 xfailed; ruff clean (fresh clone, 2026-12-09, commit 7ae1e63)."
+    },
+    {
+      "name": "Netvrio",
+      "display_name": "Netvrio Risk Manager",
+      "repo": "sandysunny99/Netvrio-risk-manager",
+      "featured": true,
+      "category": "Flagship",
+      "summary": "Payment risk console. Events pass HMAC verification, strict schemas, tenant binding, a raw-PAN guard and a replay window, then a deterministic risk score and policy engine decide; AI is advisory only and every decision lands in a hash-chained audit ledger.",
+      "stack": ["Python", "FastAPI", "Pydantic", "SQLAlchemy", "LightGBM", "React", "TypeScript"],
+      "domains": ["AI & data security", "Agentic AI & research"],
+      "evidence_kinds": ["tests", "audit", "human gate"],
+      "maturity": "Prototype",
+      "evidence_level": "E3",
+      "evidence": "464 passed, 1 skipped (fresh clone, 2026-12-09, commit d22ca0c). Detection figures are from a synthetic benchmark only: the served pipeline flags 73-90% of fraud scenarios at 47-52% precision (evaluation/served_pipeline_report.json). Razorpay test mode only; no real cardholder data."
+    },
+    {
+      "name": "ForgeGuard-AI",
+      "repo": "sandysunny99/forgeguard-ai",
+      "featured": true,
+      "category": "Research",
+      "summary": "M.Tech CSE thesis (SRM): a read-only agentic watchdog that separates cyber-attacks from machine faults in automotive plant sensor data and explains each case with cited evidence. Nothing in the core package writes to a PLC or industrial device.",
+      "stack": ["Python", "scikit-learn", "PyOD", "River", "LightGBM", "DuckDB", "LangGraph", "OPC UA", "Modbus"],
+      "domains": ["Agentic AI & research", "Endpoint security"],
+      "evidence_kinds": ["tests", "audit", "human gate"],
+      "maturity": "Ongoing research",
+      "evidence_level": "E2",
+      "evidence": "153 passed, 5 skipped (fresh clone of the working repo, 2026-12-09). Phase 1A baselines done; triage model, Modbus mirror and full evaluation still to build per docs/PHASE_PLAN.md."
+    },
+    {
+      "name": "Medical RAG",
+      "display_name": "Adaptive Trust-Aware Medical RAG",
+      "repo": "sandysunny99/adaptive-trust-medical-rag",
+      "featured": true,
+      "category": "Research",
+      "summary": "Research testbed for evidence-grounded pharmacology question answering that abstains rather than guesses. Not a clinical decision system.",
+      "stack": ["Python", "FastAPI", "SQLAlchemy", "pgvector", "sentence-transformers", "React", "TypeScript"],
+      "domains": ["AI & data security", "Agentic AI & research"],
+      "evidence_kinds": ["tests", "human gate"],
+      "maturity": "Research prototype",
+      "evidence_level": "E3",
+      "evidence": "1905 passed, 4 skipped, 1 xfailed with TESTING=1 (fresh clone, 2026-12-09, commit bed2856). No clinical validation."
+    },
+    {
+      "name": "Secure Routing in IoT Networks",
+      "repo": "sandysunny99/Secure-Routing-in-IoT-Networks-",
+      "featured": false,
+      "category": "Academic",
+      "summary": "Python simulation of RPL routing, a sinkhole attack and trust-based rerouting, with a Streamlit dashboard.",
+      "stack": ["Python", "Streamlit"],
+      "domains": ["Endpoint security"],
+      "evidence_kinds": [],
+      "maturity": "Complete (academic)",
+      "evidence_level": "E1",
+      "evidence": "No test suite run."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+name: verify-profile
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Banner is up to date with data/projects.json
+        run: |
+          python3 scripts/make_banner.py
+          git diff --exit-code assets/
+      - name: README matches data files
+        run: python3 scripts/verify-profile.py

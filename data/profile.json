@@ -1,0 +1,18 @@
+{
+  "name": "Mummuluri Sandeep Sunny",
+  "github": "sandysunny99",
+  "headline": "Cybersecurity & Agentic AI Engineer | Endpoint Security | Cloud Security | M.Tech CSE | Applied AI Research",
+  "philosophy": "Evidence before autonomy",
+  "links": {
+    "github": "https://github.com/sandysunny99",
+    "linkedin": "https://www.linkedin.com/in/mummuluri-sandeep-sunny/",
+    "portfolio": null,
+    "resume": null
+  },
+  "claims": [
+    {"claim": "Professional experience at HCLTech in enterprise endpoint security", "source": "owner brief 2026-12-10; indexed LinkedIn", "status": "owner-stated, not checked against resume", "published": true, "detail_withheld": "job title and dates until the resume is supplied"},
+    {"claim": "Microsoft SQL Server administration and Azure database migration", "source": "owner brief 2026-12-10", "status": "owner-stated, not checked against resume", "published": true},
+    {"claim": "M.Tech Computer Science and Engineering, SRMIST", "source": "owner brief 2026-12-10; forgeguard-ai README", "status": "consistent across sources", "published": true},
+    {"claim": "Certifications (7)", "source": "data/certifications.json", "status": "unverified", "published": false}
+  ]
+}
