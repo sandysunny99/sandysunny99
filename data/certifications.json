@@ -1,0 +1,12 @@
+{
+  "note": "Listed by the owner on 2026-12-10. Every entry stays 'unverified' until a credential URL is added and checked. Only verified entries appear in README.md.",
+  "certifications": [
+    {"group": "Cloud engineering", "name": "Microsoft Certified: Azure Administrator Associate", "code": "AZ-104", "issuer": "Microsoft", "credential_url": null, "status": "unverified"},
+    {"group": "Cloud engineering", "name": "Microsoft Certified: Azure Fundamentals", "code": "AZ-900", "issuer": "Microsoft", "credential_url": null, "status": "unverified"},
+    {"group": "Cloud engineering", "name": "Associate Cloud Engineer", "code": "ACE", "issuer": "Google Cloud", "credential_url": null, "status": "unverified"},
+    {"group": "Cybersecurity", "name": "Microsoft Certified: Security, Compliance, and Identity Fundamentals", "code": "SC-900", "issuer": "Microsoft", "credential_url": null, "status": "unverified"},
+    {"group": "Artificial intelligence", "name": "Microsoft Certified: Azure AI Fundamentals", "code": "AI-900", "issuer": "Microsoft", "credential_url": null, "status": "unverified"},
+    {"group": "Data and automation", "name": "Microsoft Certified: Azure Database Administrator Associate", "code": "DP-300", "issuer": "Microsoft", "credential_url": null, "status": "unverified"},
+    {"group": "Data and automation", "name": "Microsoft Certified: Power Platform Fundamentals", "code": "PL-900", "issuer": "Microsoft", "credential_url": null, "status": "unverified"}
+  ]
+}
